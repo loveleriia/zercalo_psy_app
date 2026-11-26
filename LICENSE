@@ -1,0 +1,48 @@
+MIT License
+
+Copyright (c) 2026 <автор>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+
+NOTICE / ПРИМЕЧАНИЕ
+
+The MIT License above applies only to the original source code of this
+application (markup, styles, scripts and interface texts written by the
+author). The screening questionnaires, rating scales, scoring rules, cut-off
+values and experimental-psychological tasks included in the application
+(including, but not limited to, PHQ-9, GAD-7, C-SSRS, MDQ, HCL-32, PDSS-SR,
+Mini-SPIN, OCI-R, DCQ, PCL-5, ITQ, DES-II, ACE, MSI-BPD, SAPAS, PID-5-BF,
+ASRS v1.1, AQ-10, AQ-50, RAADS-14, SCOFF, EAT-26, AUDIT, DAST-10, AIS,
+STOP-Bang, PQ-16, WHODAS 2.0 and the methods of A. R. Luria, W. Schulte,
+S. Ya. Rubinstein, T. Dembo and others) remain the property of their
+respective authors and copyright holders. They are NOT covered by the MIT
+License and are reproduced for non-commercial educational purposes with
+attribution. Translations and adaptations are unofficial unless stated
+otherwise. Obtain permission from the respective rights holders before any
+commercial use or redistribution of these instruments.
+
+Лицензия MIT распространяется только на исходный код приложения. Опросники,
+шкалы, правила подсчёта, пороговые значения и экспериментально-
+психологические методики принадлежат их авторам и правообладателям, не
+подпадают под лицензию MIT и используются в некоммерческих образовательных
+целях со ссылкой на источники. Переводы и адаптации — неофициальные, если не
+указано иное. Перед коммерческим использованием или распространением этих
+материалов получите разрешение правообладателей.
