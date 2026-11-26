@@ -13,12 +13,6 @@
 </p> <br>
 
 <p align="center">
-  <img src="assets/features.svg" alt="Бесплатно · Без регистрации · Данные у вас · Онлайн · Telegram Mini App · 18+">
-</p>
-
----
-
-<p align="center">
   <a href="https://loveleriia.github.io/zercalo_psy_app/">
     <img src="https://img.shields.io/badge/Открыть_зерцало-AD9BEE?style=for-the-badge&logoColor=white" alt="Открыть зерцало">
   </a>
@@ -26,11 +20,17 @@
     <img src="https://img.shields.io/badge/Скачать-252330?style=for-the-badge&logoColor=white" alt="Скачать">
   </a>
 </p>
+
+---------------
+<p align="center">
+  <img src="assets/features.svg" alt="Бесплатно · Без регистрации · Данные у вас · Онлайн · Telegram Mini App · 18+">
+</p>
+
+---------------
+
 <p align="center">
   <img src="docs/screenshots/desktop-results.png" alt="результаты" width="820">
 </p>
-
----
 
 > [!WARNING]
 > **зерцало — это не диагноз и не замена врачу.** Сервис помогает заметить, что с вами происходит, и прийти к специалисту подготовленным. Выводы строятся только на ваших ответах, поэтому могут ошибаться. Не начинайте и не меняйте лечение по результатам — только вместе с врачом. Для взрослых, **18+**.
